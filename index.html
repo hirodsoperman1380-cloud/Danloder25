@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>دانلود SHOLEX</title>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--night:#07021a;--panel:#140a38;--text:#eee9ff;--soft:#a99fd6;--pink:#e83cff;--blue:#2ec8ff}
+*{box-sizing:border-box;margin:0}
+body{background:var(--night);color:var(--text);font:400 16px/1.9 Vazirmatn,Tahoma,sans-serif;overflow-x:hidden}
+main{max-width:34rem;margin:auto;padding-bottom:6rem}
+.hero img{display:block;width:100%;height:auto;-webkit-mask-image:linear-gradient(#000 85%,transparent);mask-image:linear-gradient(#000 85%,transparent)}
+.pad{padding:0 1.1rem}
+h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.btn{display:block;width:100%;text-align:center;font:900 1.3rem Vazirmatn,Tahoma,sans-serif;color:#fff;text-decoration:none;padding:1rem;border:2px solid #fff6;cursor:pointer;background:linear-gradient(90deg,var(--pink),#6a2bff,var(--blue));background-size:200%;border-radius:.4rem 1.6rem;box-shadow:0 0 24px #e83cffaa,0 0 44px #2ec8ff55;animation:s 3s linear infinite alternate}
+.ghost{background:none;animation:none;box-shadow:none;border-color:var(--blue);font-size:1rem;padding:.6rem;margin-top:1rem}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.btn:active{transform:scale(.97)}
+@keyframes s{to{background-position:100%}}
+h2{margin:2.5rem 0 .7rem;font-size:1.25rem;text-shadow:0 0 14px var(--pink)}
+.box{background:var(--panel);border:1px solid #7b4dff88;border-radius:.4rem 1.4rem;box-shadow:inset 0 0 26px #6a2bff44;padding:.9rem 1.1rem}
+dl div{display:flex;justify-content:space-between;gap:1rem;padding:.35rem 0;border-bottom:1px solid #ffffff14}
+dt{color:var(--soft)}dd{direction:ltr;color:var(--blue);font-weight:700}
+#hash{direction:ltr;word-break:break-all;font-size:.75rem;color:var(--soft);margin-top:.6rem}
+#log{white-space:pre-line}
+ul,ol{padding-inline-start:1.3rem}
+.orb{position:fixed;width:6px;height:6px;border-radius:50%;background:var(--pink);box-shadow:0 0 12px 3px var(--pink);bottom:-10px;pointer-events:none;animation:u 9s linear infinite}
+@keyframes u{to{transform:translateY(-105vh);opacity:0}}
+@media(prefers-reduced-motion:reduce){.btn,.orb{animation:none}.orb{display:none}}
+.hero{position:relative;perspective:800px;overflow:hidden}
+.hero img{transition:transform .2s}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 42%,#fff3 50%,transparent 58%) -200% 0/250% 100% no-repeat;animation:g 5s ease-in-out infinite;pointer-events:none}
+@keyframes g{60%,100%{background-position:250% 0}}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;list-style:none;padding:0}
+.cards li{background:var(--panel);border:1px solid #2ec8ff77;border-radius:.4rem 1.4rem;padding:1rem .6rem;text-align:center;font-weight:700;box-shadow:inset 0 0 24px #6a2bff55}
+.cards b{display:block;font-size:2.2rem;filter:drop-shadow(0 0 10px var(--pink))}
+.dock{position:fixed;inset:auto 0 0;padding:.6rem 1.1rem calc(.6rem + env(safe-area-inset-bottom));background:#07021ae6;border-top:1px solid var(--pink);transform:translateY(110%);visibility:hidden;transition:.3s;z-index:2}
+.dock.on{transform:none;visibility:visible}
+.dock .btn{max-width:32rem;margin:auto;font-size:1.05rem;padding:.55rem}
+@media(prefers-reduced-motion:reduce){.hero::after{display:none}}
+</style>
+</head>
+<body>
+<main>
+<div class="hero"><img src="art.jpg" alt="روح تاج‌دار SHOLEX"></div>
+<div class="pad">
+<h1>SHOLEX</h1>
+<a class="btn" href="https://github.com/hirodsoperman1380-cloud/Danloder25/releases/latest/download/SHOLEX.apk">دانلود برای اندروید</a>
+<button class="btn ghost" id="share">فرستادن برای دوستان</button>
+
+<h2>جزئیات بیلد</h2>
+<div class="box">
+<dl>
+<div><dt>نسخه</dt><dd id="ver">…</dd></div>
+<div><dt>تاریخ انتشار</dt><dd id="date">…</dd></div>
+<div><dt>حجم</dt><dd id="size">…</dd></div>
+<div><dt>تعداد دانلود این نسخه</dt><dd id="count">…</dd></div>
+<div><dt>پردازنده</dt><dd>arm64-v8a</dd></div>
+</dl>
+<p id="hash"></p>
+</div>
+
+<h2>تازه‌های این نسخه</h2>
+<div class="box"><p id="log">بهبودهای عمومی</p></div>
+
+<h2>داخل SHOLEX</h2>
+<ul class="cards">
+<li><b>⚔️</b>بازی‌ها، مثل Frost Arena</li>
+<li><b>💬</b>دوستان و گفت‌وگو</li>
+<li><b>💎</b>فروشگاه</li>
+<li><b>👑</b>پروفایل بازیکن</li>
+</ul>
+
+<h2>نصب</h2>
+<div class="box"><ol>
+<li>فایل را دانلود و باز کن.</li>
+<li>اگر گوشی خواست، «نصب از این منبع» را فعال کن.</li>
+<li>«نصب» را بزن.</li>
+</ol></div>
+</div>
+</main>
+<div class="dock" id="dock"><a class="btn" href="https://github.com/hirodsoperman1380-cloud/Danloder25/releases/latest/download/SHOLEX.apk">👑 دانلود SHOLEX</a></div>
+<script>
+const $=id=>document.getElementById(id);
+for(let i=0;i<14;i++){const o=document.createElement('i');o.className='orb';o.style.left=Math.random()*100+'vw';o.style.animationDelay=Math.random()*9+'s';if(i%2){o.style.background='var(--blue)';o.style.boxShadow='0 0 12px 3px var(--blue)'}document.body.append(o)}
+$('share').onclick=async e=>{try{if(navigator.share)await navigator.share({title:'SHOLEX',url:location.href});else{await navigator.clipboard.writeText(location.href);e.target.textContent='لینک کپی شد'}}catch(_){}};
+new IntersectionObserver(([e])=>$('dock').classList.toggle('on',!e.isIntersecting&&e.boundingClientRect.top<0)).observe(document.querySelector('a.btn'));
+const art=document.querySelector('.hero img');
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+art.parentNode.onpointermove=e=>{const r=art.getBoundingClientRect();art.style.transform=`rotateY(${((e.clientX-r.left)/r.width-.5)*8}deg) scale(1.04)`};
+art.parentNode.onpointerleave=art.parentNode.onpointercancel=()=>art.style.transform='';}
+fetch('https://api.github.com/repos/hirodsoperman1380-cloud/Danloder25/releases/latest')
+.then(r=>r.ok?r.json():Promise.reject())
+.then(d=>{const a=d.assets.find(x=>x.name==='SHOLEX.apk');if(!a)throw 0;
+$('ver').textContent=d.tag_name;
+$('date').textContent=new Date(d.published_at).toLocaleDateString('fa-IR');
+$('size').textContent=(a.size/1048576).toFixed(1)+' MB';
+$('count').textContent=a.download_count;
+if(a.digest)$('hash').textContent=a.digest;
+if(d.body)$('log').textContent=d.body;})
+.catch(()=>['ver','date','size','count'].forEach(i=>$(i).textContent='—'));
+</script>
+</body>
+</html>
